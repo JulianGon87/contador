@@ -1,0 +1,27 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+}
+
+#contador {
+    background-color: #36D3B9;
+    color: white;
+    font-size: 5rem;
+    padding: 40px 60px;
+    border: 1px solid #2db39c;
+    border-radius: 8px;
+    cursor: pointer;
+    min-width: 180px;
+    text-align: center;
+    transition: background-color 0.2s;
+    user-select: none;
+}
+
+#contador:hover {
+    background-color: #2db39c;
+}
